@@ -1,10 +1,6 @@
 class Solution(object):
     def threeSumClosest(self, nums, target):
-        """
-        :type nums: List[int]
-        :type target: int
-        :rtype: int
-        """
+        
         nums.sort()
         close_sum = nums[0] + nums[1] + nums[2]
         for i in range(len(nums) - 2):
